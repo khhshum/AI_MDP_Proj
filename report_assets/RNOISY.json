@@ -1,0 +1,1 @@
+{"model": "RBMK-NOISY", "effective_section": 17.6, "neutron_flux": 50000000000000.0, "core_volume": 9420000.0, "fision_energy": 3.2e-11, "probabilities": {"decrease": [0.34, 0.33, 0.33], "maintain": [0.34, 0.33, 0.33], "increase": [0.33, 0.33, 0.34]}}
